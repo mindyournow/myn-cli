@@ -39,6 +39,17 @@ dist/
 .claude/
 .planning/
 .tldr/
-.beads/
 .venv/
 workspaces/
+
+# PAN-2541: permanent state is on overdeck-state; workspace runtime stays local.
+.pan/
+.beads/
+.overdeck/continue.json
+.overdeck/spec.vbrief.json
+.overdeck/sessions.jsonl
+.overdeck/feedback/
+.overdeck/review/
+.overdeck/test/
+.overdeck/kickoff.md
+.overdeck/agent-mcp.json

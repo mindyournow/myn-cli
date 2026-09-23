@@ -43,7 +43,6 @@ dist/
 workspaces/
 
 # PAN-2541: permanent state is on overdeck-state; workspace runtime stays local.
-.pan/
 .beads/
 .overdeck/continue.json
 .overdeck/spec.vbrief.json

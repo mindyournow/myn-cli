@@ -52,3 +52,10 @@ workspaces/
 .overdeck/test/
 .overdeck/kickoff.md
 .overdeck/agent-mcp.json
+
+# Overdeck runtime artifacts (ephemeral, not tracked)
+.pan/events/
+.pan/review/
+.pan/prompts/
+.pan/test/
+.claude/skills/
